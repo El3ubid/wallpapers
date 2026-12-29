@@ -4,7 +4,7 @@ My wallpaper collection.
 
 ## Current
 
-![Current wallpaper](wallpaper-gw1dye.jpg)
+![Current wallpaper](wallpapers/wallpaper-gw1dye.jpg)
 
 ## License
 
